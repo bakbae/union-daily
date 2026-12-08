@@ -1,0 +1,24 @@
+{
+ "schema": "ax-telegram/1",
+ "posts": {
+  "2026-12-08": {
+   "message_id": 2,
+   "hash": "a291089f28c105d5",
+   "sent_at": "2026-12-08T17:36:14+09:00",
+   "edited_at": null
+  }
+ },
+ "check": {
+  "ok": true,
+  "bot": "@hc_union_daily_bot",
+  "chat": "@hc_union_daily",
+  "title": "노동조합 Daily Newsletter",
+  "subscribers": 2,
+  "error": null,
+  "at": "2026-12-08T17:36:13+09:00"
+ },
+ "last": {
+  "at": "2026-12-08T17:36:14+09:00",
+  "result": "2026-12-08 게시"
+ }
+}
