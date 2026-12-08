@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
- "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "id": "union-daily",
+ "name": "노동조합 Daily Newsletter",
+ "cover_word": "UNION",
+ "description": "노동법·임금협상·노동계 동향과 금융권 인사·조직 변화를 평일 오전 9시에 정리합니다.",
+ "frequency_label": "평일 오전 9시",
+ "team": "하나캐피탈 노동조합",
+ "news_title": "노동·노사 동향",
  "data_tab": false,
  "telegram": "",
- "send_at": "08:00",
- "web_url": "",
+ "send_at": "09:00",
+ "web_url": "https://bakbae.github.io/union-daily",
  "hub_url": ""
 }
