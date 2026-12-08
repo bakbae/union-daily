@@ -7,7 +7,7 @@
  "team": "하나캐피탈 노동조합",
  "news_title": "노동·노사 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_union_daily",
  "send_at": "09:00",
  "web_url": "https://bakbae.github.io/union-daily",
  "hub_url": ""
